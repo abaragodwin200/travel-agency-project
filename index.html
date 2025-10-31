@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+       <link rel="stylesheet" href="index.css">
+    <title>Japa with ceebii</title>
+</head>
+<body>
+    <header class="page-header">
+        <nav class="navbar navbar-expand-sm bg-success navbar-light py-1">
+            <div class="container-fluid">
+                <a class="navbar-brand bg-super-subtle-primary text-white fw-bold" href="#">Japa with ceebii</a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#travelNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="travelNavbar">
+                
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">DESTINATIONS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tours">TOURS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">CONTACT</a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero text-center text-info py-5" style="background-image: url(images/bgpics.jpg); 
+    background-size: cover;
+    background-position: center;
+    height: 90vh;">
+         <div class="overlay"></div>
+         <div class="container position-relative" style="z-index: 1;">
+            <h1 class="display-4 fw-bold">Japa with Ceebii</h1>
+            <p class="lead mb-4">From naija to the world🌍 &mdash; your journey starts here!</p>
+            <a class="btn btn-success" href="#">Plan Your Trip Now</a>
+         </div>
+    </section>
+
+        <section id="destinations" class="container-fluid my-5 bg-super-subtle-primary">
+            <h2 class="text-center mb-4 bg-secondary py-4 mb-3">Our Most Visited Destinations</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                       <img src="images/greece.jpg" class="card-img-top" alt="Santorini">
+                        <div class="card-body">
+                            <h4 class="card-title">Santorini, Greece</h4>
+                            <span class="badge bg-danger text-dark">Hot</span>
+                            <p class="card-text">A volcanic island in the Aegean Sea, known for its whitewashed houses, blue-domed churches, and stunning sunsets over the caldera.</p>
+                            <a href="#" class="btn btn-primary">Learn More!</a>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                       <img src="images/canada.jpg" class="card-img-top" alt="banff park">
+                        <div class="card-body">
+                            <h4 class="card-title">Banff National Park, Canada</h4>
+                            <p class="card-text">Located in Alberta’s Rocky Mountains, it’s famous for its turquoise lakes, snow-covered peaks, and beautiful hiking trails.</p>
+                            <a href="#" class="btn btn-primary">Learn More!</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                       <img src="images/bali.jpg" class="card-img-top" alt="bali island" height="300px">
+                        <div class="card-body">
+                            <h4 class="card-title">Bali, Indonesia</h4>
+                            <p class="card-text">An island in Southeast Asia known for its tropical beaches, rice terraces, temples, and rich cultural traditions.</p>
+                            <a href="#" class="btn btn-primary">Learn More!</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    <section id="tours" class="container-fluid bg-super-subtle-primary text-dark my-5">
+        <h2 class="text-center text-dark bg-secondary py-4 mb-3">Our Tour Packages</h2>
+        <div class="accordion" id="tourPackages">
+           <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#packageOne" aria-expanded="true" aria-controls="packageOne">
+                    ✈️ Greece Getaway!
+                    <span class="badge bg-primary text-white ms-2">View Details</span>
+                 </button>
+            </h2>
+            <div id="packageOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#tourPackages">
+                <div class="accordion-body">
+                    5 days in Santorini, Greece including hotel, guided city tour, and amazing view of the striking architecture &mdash; whitewashed houses. <br>
+                     <strong>Price:</strong> $1,200.
+                </div>
+            </div>
+           </div>
+
+            <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#packageTwo" aria-expanded="false" aria-controls="packageTwo">
+                    🏞️ let's explore BANFF!
+                    <span class="badge bg-primary text-white ms-2">View Details</span>
+                 </button>
+            </h2>
+            <div id="packageTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#tourPackages">
+                <div class="accordion-body">
+                     Explore the stunning Canadian Rockies with turquoise lakes, snow-capped mountains, and hiking trails. <br> 
+                     Includes 6 days accommodation, guided tours, and nature activities. <br>  
+                     <strong>Price:</strong> $1,500 per person
+                </div>
+            </div>
+           </div>
+           <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#packageThree" aria-expanded="false" aria-controls="packageThree">
+                   🏝️ Bali Escape!
+                   <span class="badge bg-primary text-white ms-2">View Details</span>
+                 </button>
+            </h2>
+            <div id="packageThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#tourPackages">
+                <div class="accordion-body">
+                      Enjoy a tropical getaway in Bali with pristine beaches, cultural temples, and adventure activities.  
+                     Includes 7 days accommodation, guided tours, and beach excursions.  
+                     <strong>Price:</strong> $1,200 per person.
+                </div>
+            </div>
+           </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-super-subtle-primary text-success py-4">
+        <div class="container-fluid">
+            <h2 class="text-center text-dark bg-secondary py-4 mb-4">Contact Us!</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter Your Name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter Your Email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="destination" class="form-label">Destination of Interest</label>
+                            <select class="form-select" id="destination">
+                                <option selected>select an option</option>
+                                <option value="lagos">Santorini, Greece</option>
+                                <option value="abuja">Banff National Park, Canada</option>
+                                <option value="Indonesia">Bali island Indonesia</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Type Your Message"></textarea>
+                        </div>
+
+                        <!-- <div class="text-center"> -->
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        <!-- </div> -->
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <div class="mb-2 mb-md-0" style="color: beige;">
+                &copy; 2025 Japa with Ceebii. All rights reserved.
+            </div>
+            <div>
+                <a href="#" class="text-light me-3 fs-5"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-light me-3 fs-5"><i class="bi bi-tiktok"></i></a>
+                <a href="#" class="text-light me-3 fs-5"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
